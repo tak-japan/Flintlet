@@ -6,6 +6,10 @@ Flintlet is designed around one idea: **AI you use without feeling like you're u
 
 > **Status:** Early prototype (`v0.1.0`). The UI is currently English-only, and Flintlet only outputs suggested commands—it does **not** automatically execute them.
 
+## Screenshots
+<img width="678" height="250" alt="スクリーンショット 2026-12-18 21 41 50" src="https://github.com/user-attachments/assets/2132492e-9414-4c39-a4c6-0a91278ea8b5" />
+<img width="682" height="556" alt="スクリーンショット 2026-12-18 21 42 16" src="https://github.com/user-attachments/assets/c65a7e91-b7c1-4a97-b4d4-e2a16b96bb38" />
+
 ## Key Features (v0.1.0)
 
 ### Active App Context & Quick Actions
