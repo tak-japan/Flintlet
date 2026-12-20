@@ -1,6 +1,6 @@
 # Flintlet
 
-A lightweight (~3 MB Universal) native macOS local LLM launcher powered by Ollama.
+A lightweight native macOS local LLM launcher powered by Ollama.
 
 Flintlet is designed around one idea: **AI you use without feeling like you're using AI.** Instead of opening a heavy chat window and typing long prompts, Flintlet stays light, adapts to your frontmost app, helps you reference local files quickly, and keeps you in control.
 
