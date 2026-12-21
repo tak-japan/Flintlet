@@ -4,6 +4,11 @@ A lightweight native macOS local LLM launcher powered by Ollama.
 
 Flintlet is designed around one idea: **AI you use without feeling like you're using AI.** Instead of opening a heavy chat window and typing long prompts, Flintlet stays light, adapts to your frontmost app, helps you reference local files quickly, and keeps you in control.
 
+# Screenshot
+<img width="682" height="224" alt="image" src="https://github.com/user-attachments/assets/7eb23f57-3f41-4d69-bed4-c11758c2228e" />
+<img width="681" height="337" alt="image" src="https://github.com/user-attachments/assets/635762d9-b9eb-4b05-9c9e-3ace86ae885c" />
+<img width="682" height="289" alt="image" src="https://github.com/user-attachments/assets/9ded8870-fc74-47da-bcca-c67a795623b9" />
+
 > **Status:** Early prototype (`v0.1.0`). The UI is currently English-only, and Flintlet only outputs suggested commands—it does **not** automatically execute them.
 
 ## Key Features (v0.1.0)
