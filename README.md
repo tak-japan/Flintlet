@@ -64,7 +64,7 @@ Type `@` (or paste/type a path starting with `~/` or containing multiple `/`) to
 ## Building from Source
 
 ```bash
-git clone [https://github.com/tak-japan/Flintlet.git](https://github.com/tak-japan/Flintlet.git)
+git clone https://github.com/tak-japan/Flintlet.git
 cd Flintlet
 open Flintlet.xcodeproj
 ```
