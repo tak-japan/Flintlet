@@ -99,7 +99,7 @@ Toggle **File Operations** in the header to execute common file tasks locally in
 ## Building from Source
 
 ```bash
-git clone [https://github.com/tak-japan/Flintlet.git](https://github.com/tak-japan/Flintlet.git)
+git clone https://github.com/tak-japan/Flintlet.git
 cd Flintlet
 open Flintlet.xcodeproj
 ```
